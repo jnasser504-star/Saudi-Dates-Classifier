@@ -1,4 +1,4 @@
-git add .
+
 [README.md](https://github.com/user-attachments/files/36986983/README.md)
 # Saudi Dates Classifier | مصنّف التمر السعودي
 
